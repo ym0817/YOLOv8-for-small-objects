@@ -1,0 +1,23 @@
+2026-01-21 15:31:04,877 INFO    MainThread:9336 [wandb_setup.py:_flush():80] Current SDK version is 0.23.1
+2026-01-21 15:31:04,877 INFO    MainThread:9336 [wandb_setup.py:_flush():80] Configure stats pid to 9336
+2026-01-21 15:31:04,877 INFO    MainThread:9336 [wandb_setup.py:_flush():80] Loading settings from C:\Users\Administrator\.config\wandb\settings
+2026-01-21 15:31:04,878 INFO    MainThread:9336 [wandb_setup.py:_flush():80] Loading settings from E:\AlgoData\Trains\YOLOv8-for-small-objects-main\wandb\settings
+2026-01-21 15:31:04,878 INFO    MainThread:9336 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2026-01-21 15:31:04,878 INFO    MainThread:9336 [wandb_init.py:setup_run_log_directory():714] Logging user logs to E:\AlgoData\Trains\YOLOv8-for-small-objects-main\wandb\offline-run-20260121_153104-pr3l5zbf\logs\debug.log
+2026-01-21 15:31:04,878 INFO    MainThread:9336 [wandb_init.py:setup_run_log_directory():715] Logging internal logs to E:\AlgoData\Trains\YOLOv8-for-small-objects-main\wandb\offline-run-20260121_153104-pr3l5zbf\logs\debug-internal.log
+2026-01-21 15:31:04,878 INFO    MainThread:9336 [wandb_init.py:init():841] calling init triggers
+2026-01-21 15:31:04,879 INFO    MainThread:9336 [wandb_init.py:init():846] wandb.init called with sweep_config: {}
+config: {'task': 'detect', 'mode': 'train', 'model': 'model_configs/yolov8s-p2_woP5_sandwich_CBAM.yaml', 'data': 'v8_config.yaml', 'epochs': 100, 'time': None, 'patience': 300, 'batch': 32, 'imgsz': 640, 'save': True, 'save_period': -1, 'cache': True, 'device': '0', 'workers': 0, 'project': 'PSL_ADC', 'name': 'train_20260121_153101', 'exist_ok': False, 'pretrained': True, 'optimizer': 'auto', 'verbose': True, 'seed': 0, 'deterministic': True, 'single_cls': False, 'rect': False, 'cos_lr': False, 'close_mosaic': 0, 'resume': False, 'amp': False, 'fraction': 1.0, 'profile': False, 'freeze': None, 'multi_scale': False, 'overlap_mask': True, 'mask_ratio': 4, 'dropout': 0.0, 'val': True, 'split': 'val', 'save_json': False, 'save_hybrid': False, 'conf': None, 'iou': 0.7, 'max_det': 300, 'half': False, 'dnn': False, 'plots': True, 'source': None, 'vid_stride': 1, 'stream_buffer': False, 'visualize': False, 'augment': False, 'agnostic_nms': False, 'classes': None, 'retina_masks': False, 'embed': None, 'show': False, 'save_frames': False, 'save_txt': False, 'save_conf': False, 'save_crop': False, 'show_labels': True, 'show_conf': True, 'show_boxes': True, 'line_width': None, 'format': 'torchscript', 'keras': False, 'optimize': False, 'int8': False, 'dynamic': False, 'simplify': False, 'opset': None, 'workspace': 4, 'nms': False, 'lr0': 0.01, 'lrf': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'warmup_epochs': 3.0, 'warmup_momentum': 0.8, 'warmup_bias_lr': 0.1, 'box': 7.5, 'cls': 0.5, 'dfl': 1.5, 'pose': 12.0, 'kobj': 1.0, 'label_smoothing': 0.0, 'nbs': 64, 'hsv_h': 0.02, 'hsv_s': 0.7, 'hsv_v': 0.4, 'degrees': 0.0, 'translate': 0.1, 'scale': 0.1, 'shear': 0.0, 'perspective': 0.0, 'flipud': 0.5, 'fliplr': 0.5, 'mosaic': 1.0, 'mixup': 0.0, 'copy_paste': 0.0, 'auto_augment': 'randaugment', 'erasing': 0.4, 'crop_fraction': 1.0, 'cfg': None, 'tracker': 'botsort.yaml', 'save_dir': 'PSL_ADC\\train_20260121_153101', '_wandb': {}}
+2026-01-21 15:31:04,879 INFO    MainThread:9336 [wandb_init.py:init():889] starting backend
+2026-01-21 15:31:07,381 INFO    MainThread:9336 [wandb_init.py:init():892] sending inform_init request
+2026-01-21 15:31:07,456 INFO    MainThread:9336 [wandb_init.py:init():900] backend started and connected
+2026-01-21 15:31:07,459 INFO    MainThread:9336 [wandb_init.py:init():970] updated telemetry
+2026-01-21 15:31:07,460 INFO    MainThread:9336 [wandb_init.py:init():994] communicating run to backend with 90.0 second timeout
+2026-01-21 15:31:07,799 INFO    MainThread:9336 [wandb_init.py:init():1041] starting run threads in backend
+2026-01-21 15:31:07,948 INFO    MainThread:9336 [wandb_run.py:_console_start():2521] atexit reg
+2026-01-21 15:31:07,948 INFO    MainThread:9336 [wandb_run.py:_redirect():2369] redirect: wrap_raw
+2026-01-21 15:31:07,949 INFO    MainThread:9336 [wandb_run.py:_redirect():2438] Wrapping output streams.
+2026-01-21 15:31:07,949 INFO    MainThread:9336 [wandb_run.py:_redirect():2461] Redirects installed.
+2026-01-21 15:31:07,955 INFO    MainThread:9336 [wandb_init.py:init():1081] run started, returning control to user process
+2026-01-22 08:51:41,972 INFO    wandb-AsyncioManager-main:9336 [service_client.py:_forward_responses():80] Reached EOF.
+2026-01-22 08:51:41,972 INFO    wandb-AsyncioManager-main:9336 [mailbox.py:close():137] Closing mailbox, abandoning 0 handles.

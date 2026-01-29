@@ -1,0 +1,47 @@
+path: E:\\AlgoData\\Trains\\Recipe
+samples_path: DataTRY\\VisDrone2019_images
+xlms_path: DataTRY\\VisDrone2019_annotations
+backup: SN01
+layername: VisDrone2019      #    default    GP_PHO
+#pretrained: default     #    defGP_PHOault 或pt文件绝对路径
+pretrained: E:\\AlgoData\Trains\\YOLOv8-for-small-objects-main\\model_configs\\yolov8m-p2_woP5_sandwich_CBAM.yaml
+data_name: SN01
+dataset_ratio: [0.8,0.2]
+dataset_types: ['train','val']
+img_size: 640
+batch_size: 32
+init_lr: 0.01    #叠加训练这里可以设置小一点，比如0.0005，从头训练一般设为0.01
+final_lr: 0.01
+max_epoch: 100
+methods: 0
+train: DataTRY\\SN01\\images\\train
+val: DataTRY\\SN01\\images\\val
+test:
+MST: False
+resume: False
+names:
+  0: pedestrian
+  1: people
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor
+
+
+#  0: 1_残留物
+#  1: 2_外延缺陷
+#  2: 3_光刻图缺
+#  3: 4_颗粒
+#  4: 5_掉柱子
+#  5: 6_圈状异常
+#  6: 7_残缺管芯
+#  7: 8_划伤
+#  8: 9_刻蚀图缺
+#  9: 10_栅氧damage
+
+
+
